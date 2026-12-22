@@ -4,6 +4,16 @@ Five MIT-licensed, WCAG 2.1 AA-verified developer color themes packaged identica
 
 Built to solve a small, recurring annoyance: keeping the exact same palette and contrast across your editor and terminal without hand-porting 120 VS Code keys, Zed tree-sitter syntax captures, and Ghostty's opaque ANSI/selection config.
 
+![ThemeForge 14-second interactive workflow: JSONC import to WCAG AA auto-fix and Zed v0.2.0 / Ghostty export](./assets/themeforge-en-demo-14s.gif)
+
+---
+
+## Before & After: 1-Click OKLCH WCAG 2.1 AA Auto-Fix
+
+Import any raw VS Code JSONC theme (with comments and trailing commas), audit low-contrast pairs, auto-fix to WCAG 2.1 AA in perceptual OKLCH space, and export to `.vsix`, Zed v0.2.0, and Ghostty locally:
+
+![ThemeForge before and after WCAG 2.1 AA auto-fix comparison](./assets/themeforge-before-after-split.png)
+
 ---
 
 ## Presets Included
