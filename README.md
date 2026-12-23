@@ -2,7 +2,9 @@
 
 Five MIT-licensed, WCAG 2.1 AA-verified developer color themes packaged identically for **VS Code / Cursor**, **Zed Editor (`schema v0.2.0`)**, and **Ghostty**, plus a practical [VS Code -> Zed & Ghostty key mapping cheat sheet](./MAPPING.md).
 
-Built to solve a small, recurring annoyance: keeping the exact same palette and contrast across your editor and terminal without hand-porting 120 VS Code keys, Zed tree-sitter syntax captures, and Ghostty's opaque ANSI/selection config.
+Built to solve a small, recurring annoyance: keeping the exact same palette and contrast across your editor and terminal without hand-porting VS Code keys, Zed tree-sitter syntax captures, and Ghostty's opaque ANSI/selection config.
+
+**Online studio (free, client-side, zero login):** [**Open ThemeForge**](https://suyuelab.com/themeforge/?ref=gh_themeforge_repo) — drop any raw VS Code JSONC theme (`//` & `/* */` comments and trailing commas handled cleanly), auto-fix WCAG 2.1 AA contrast in OKLCH, and export `.vsix` (preserving imported keys, or 120 keys for built-in presets), Zed `v0.2.0`, and Ghostty config locally.
 
 ![ThemeForge 14-second interactive workflow: JSONC import to WCAG AA auto-fix and Zed v0.2.0 / Ghostty export](./assets/themeforge-en-demo-14s.gif)
 
