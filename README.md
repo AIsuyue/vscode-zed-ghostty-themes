@@ -1,5 +1,10 @@
 # vscode-zed-ghostty-themes
 
+[![Open ThemeForge Studio](https://img.shields.io/badge/Live_Studio-ThemeForge-2563eb?style=for-the-badge)](https://suyuelab.com/themeforge/?ref=gh_themeforge_repo)
+[![VS Code to Ghostty](https://img.shields.io/badge/Converter-VS_Code_%E2%86%92_Ghostty-0f172a?style=for-the-badge)](https://suyuelab.com/vscode-theme-to-ghostty-config/?ref=gh_themeforge_repo)
+[![VS Code to Zed](https://img.shields.io/badge/Converter-VS_Code_%E2%86%92_Zed_v0.2.0-0f172a?style=for-the-badge)](https://suyuelab.com/vscode-theme-to-zed-converter/?ref=gh_themeforge_repo)
+[![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](./LICENSE)
+
 Five MIT-licensed, WCAG 2.1 AA-verified developer color themes packaged identically for **VS Code / Cursor**, **Zed Editor (`schema v0.2.0`)**, and **Ghostty**, plus a practical [VS Code -> Zed & Ghostty key mapping cheat sheet](./MAPPING.md).
 
 Built to solve a small, recurring annoyance: keeping the exact same palette and contrast across your editor and terminal without hand-porting VS Code keys, Zed tree-sitter syntax captures, and Ghostty's opaque ANSI/selection config.
